@@ -1,0 +1,18 @@
+# Ignorar carpetas de configuración del IDE
+.idea/
+*.iml
+.vscode/
+
+# Ignorar logs
+*.log
+npm-debug.log*
+
+# Ignorar builds de Java (Maven/Gradle)
+/backend/target/
+/backend/build/
+.settings/
+
+# Ignorar builds y dependencias de Node.js (Frontend)
+/frontend/node_modules/
+/frontend/dist/
+.npm/
